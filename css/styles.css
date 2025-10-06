@@ -1,0 +1,40 @@
+.navbar {
+        padding: 0.8rem 1.5rem;
+    }
+    
+    .navbar-brand span {
+        font-size: 1.2rem;
+        color: #333;
+    }
+    
+    .nav-link {
+        font-weight: 500;
+        color: #333;
+        margin: 0 10px;
+        transition: color 0.2s ease;
+    }
+    
+    .nav-link:hover,
+    .nav-link.active {
+        color: #28a745;
+    }
+    
+    .btn-success {
+        background-color: #28a745;
+        border: none;
+        font-weight: 600;
+        padding: 0.5rem 1rem;
+        border-radius: 25px;
+        transition: background-color 0.3s ease;
+    }
+    
+    .btn-success:hover {
+        background-color: #218838;
+    }
+    
+    @media (max-width: 991px) {
+        .btn-success {
+            display: block;
+            margin-top: 10px;
+        }
+    }
