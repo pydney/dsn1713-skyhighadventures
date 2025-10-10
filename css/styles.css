@@ -38,3 +38,19 @@
             margin-top: 10px;
         }
     }
+
+/* hero spacing */
+.hero-content{
+    position: relative;
+    z-index: 2;
+    color: #fff;
+    padding-top: 3rem;               /* mobile */
+  }
+  
+  @media (min-width: 768px){
+    .hero-content{ padding-top: 6rem; }  /* tablet */
+  }
+  
+  @media (min-width: 1200px){
+    .hero-content{ padding-top: 8rem; }  /* desktop */
+  }
